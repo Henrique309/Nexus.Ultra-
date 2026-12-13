@@ -1,0 +1,20 @@
+NEXUS AGENDA — ATUALIZAÇÃO DO ÍCONE E INSTALAÇÃO
+
+Arquivos para colocar na raiz do repositório GitHub:
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- icon-192.png
+- icon-512.png
+
+O ícone personalizado é a letra N em ciano sobre fundo azul-marinho.
+
+Depois de publicar no mesmo endereço HTTPS:
+1. Remova da tela inicial o atalho antigo do Nexus (pressione e segure > Remover).
+2. Abra o endereço publicado no Google Chrome.
+3. Abra o menu ⋮ e procure “Instalar app” ou “Adicionar à tela inicial”.
+4. Se aparecer “Instalar app”, escolha instalar.
+5. Abra o Nexus pela nova instalação; o ícone será o N personalizado.
+
+Importante: um atalho antigo criado como favorito/atalho comum pode continuar com o ícone genérico.
+É necessário removê-lo e criar a instalação novamente depois que os arquivos atualizados estiverem publicados.
